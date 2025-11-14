@@ -100,7 +100,7 @@ export default function Home() {
                   </p>
                   <div className="flex items-center justify-between">
                     <span className="text-xl font-bold text-foreground">
-                      ${product.price.toFixed(2)}
+                      GH₵{product.price.toFixed(2)}
                     </span>
                     <span className="text-sm text-primary font-medium group-hover:underline">
                       View Details →

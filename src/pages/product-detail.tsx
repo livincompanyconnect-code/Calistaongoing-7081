@@ -67,7 +67,7 @@ export const ProductDetail = () => {
               {product.name}
             </h1>
             <div className="text-3xl font-bold text-foreground mb-6">
-              ${product.price.toFixed(2)}
+              GH₵{product.price.toFixed(2)}
             </div>
 
             <p className="text-base text-muted-foreground mb-6 leading-relaxed">

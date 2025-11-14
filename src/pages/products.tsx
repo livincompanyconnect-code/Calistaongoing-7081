@@ -50,7 +50,7 @@ export const Products = () => {
                 </p>
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-2xl font-bold text-foreground">
-                    ${product.price.toFixed(2)}
+                    GH₵{product.price.toFixed(2)}
                   </span>
                 </div>
                 <Button

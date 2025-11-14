@@ -84,7 +84,7 @@ export const Cart = () => {
                     <Trash2 className="h-5 w-5" />
                   </button>
                   <div className="font-bold text-lg text-foreground">
-                    ${(item.product.price * item.quantity).toFixed(2)}
+                    GH₵{(item.product.price * item.quantity).toFixed(2)}
                   </div>
                 </div>
               </div>
@@ -98,7 +98,7 @@ export const Cart = () => {
               <div className="space-y-3 mb-6">
                 <div className="flex justify-between text-sm">
                   <span className="text-muted-foreground">Subtotal</span>
-                  <span className="font-medium text-foreground">${total.toFixed(2)}</span>
+                  <span className="font-medium text-foreground">GH₵{total.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between text-sm">
                   <span className="text-muted-foreground">Shipping</span>
@@ -107,7 +107,7 @@ export const Cart = () => {
                 <div className="border-t border-border pt-3">
                   <div className="flex justify-between">
                     <span className="text-base font-semibold text-foreground">Total</span>
-                    <span className="text-2xl font-bold text-foreground">${total.toFixed(2)}</span>
+                    <span className="text-2xl font-bold text-foreground">GH₵{total.toFixed(2)}</span>
                   </div>
                 </div>
               </div>
