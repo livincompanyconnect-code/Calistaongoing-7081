@@ -1,13 +1,13 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
-    "ogImage": "/og-image.png",
+    "name": "Calista",
+    "tagline": "Natural Beauty, Naturally Clean",
+    "description": "Discover luxurious beauty and cleaning products crafted with natural ingredients. From gentle cleansers to rejuvenating body care, Calista brings spa-quality products to your daily routine.",
+    "ogImage": "/logo.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
+      "email": "hello@calista.com",
+      "company": "Calista Beauty",
       "address": ""
     },
     "legal": {
@@ -16,6 +16,6 @@
     }
   },
   "theme": {
-    "defaultTheme": "dark"
+    "defaultTheme": "light"
   }
 }
